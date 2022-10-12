@@ -7,7 +7,7 @@ This year's Procurement Unconference brought together another eclectic group of 
 
 ### Agenda Setting & Reports
 
-At our unconferences the agenda for the day is set by participants expressing questions or subject areas that they feel are important to work on. Participants who suggest a topic for conversation are expected to report something of what happened during their session. The links below will take you to a Google Doc for you to see what has been reported or to add your own experience and thoughts on the subject if you were there. Those *with* some content already are emboldened. The animal names in brackets refer to the spaces that we used on the day and should not be taken as a metaphorical description of either the person leading or the subject matter!
+At our unconferences the agenda for the day is set by participants expressing questions or subject areas that they feel are important to work on. Participants who suggest a topic for conversation are expected to report something of what happened during their session. The links below will take you to a Google Doc for you to see what has been reported or to add your own experience and thoughts on the subject if you were there. Those *with* some content already are emboldened. The animal names after people's names refer to the spaces that we used on the day and should not be taken as a metaphorical description of either the person leading or the subject matter!
 
 ## Sessions
 
