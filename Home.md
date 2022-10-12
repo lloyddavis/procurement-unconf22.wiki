@@ -1,7 +1,7 @@
 
 ## Procurement Unconference 2022
 
-<a data-flickr-embed="true" href="https://www.flickr.com/photos/lloyd-davis/52422438956/in/datetaken/" title="Procurement Unconference 2022"><img src="https://live.staticflickr.com/65535/52422438956_3945a9f7b8_w.jpg" width="400" height="236" alt="Procurement Unconference 2022"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+<ahref="https://www.flickr.com/photos/lloyd-davis/52422438956/in/datetaken/" title="Procurement Unconference 2022"><img src="https://live.staticflickr.com/65535/52422438956_3945a9f7b8_w.jpg" width="400" height="236" alt="Procurement Unconference 2022"></a>
 
 This year's Procurement Unconference brought together another eclectic group of people from both public and private sectors to discuss the procurement and supply challenges surrounding digital, data and technology (DDaT) at the offices of TechUK in the City of London on Wednesday 12th October 2022.
 
