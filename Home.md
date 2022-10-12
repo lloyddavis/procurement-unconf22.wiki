@@ -1,5 +1,5 @@
 
-## Procurement Unconference 2019
+## Procurement Unconference 2022
 
 This year's Procurement Unconference brought together another eclectic group of people from both public and private sectors to discuss the procurement and supply challenges surrounding digital, data and technology (DDaT) at the offices of TechUK in the City of London on Wednesday 12th October 2022.
 
