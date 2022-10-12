@@ -13,34 +13,53 @@ At our unconferences the agenda for the day is set by participants expressing qu
 
 
 [True innovation is rarely procured as people are not looking for it]() - Alice - Tortoise
+
 [Is HMG really getting "Right Thing at the Right Price"]() - Richard - Lion
+
 [Bidding for Contracts easy or hard?]() - David - Elephant
+
 [Is it really true that Gov can't get it's own data from suppliers?]() André - Parrot
+
 [IR35 Back to business]() - James & Natalie - Dolphin
+
 
 ### Session 2
 
 [Why does David hate Contracts?]() - Paula - Lion
+
 [We're doing security wrong! gamification > policies]() - Jake - snake
+
 [To show budget or not in a tender?]() David - Ostrich
+
 [It's the Lore!! Constructively challenging custom and practice in procurement to deliver better services]() - Warren - Elephant
+
 [Writing Outcome-Based (DOAT) Contracts In Agile Environments (Is Difficult, Help Me)]() - Ben -  Tortoise
 
 ### Session 3
 
 [Outcomes are dead! Long live Outcomes! (What's happening to DOS + GCloud & the rise of DSP)]() - Alex J - Gorilla
+
 [Social Value - is it really though?]() - Natalie - Dolphin
+
 [SMEs are still at a substantial disadvantage in the public procurement process]() - Neil - Snake
+
 [How do we communicate better?]() - Kseniya - Lion
+
 [Embedding Data Ethics Standards when Procuring Advanced Tech]() - Sam - Ostrich
+
 [Buyers - Who are they?]() - David - Elephant
 
 ### Session 4
 
 [A Match Made In The Market. What makes for successful partnerships and are buyers interested?]() Alex J - Lion
+
 [How can procurement opportunities be more open?]() - David - Ostrich
+
 [Commercial Curricula that are fit for the Internet.  Developing Commercial Leaders of the Future]() - Warren - Elephant
-[Portals used by many public sector organisations are of poor quality and make the whole bid process more stressful. How can this be improved?]() - Neil - Dolphin
+
+[Portals used by many public sector organisations are of poor quality and make the whole bid process more stressful. How can this be 
+improved?]() - Neil - Dolphin
+
 [Multi-Disciplinary Teams How do we measure the performance of them?]() - Harry - Tortoise
 
 
